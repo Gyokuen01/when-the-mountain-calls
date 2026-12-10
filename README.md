@@ -1,11 +1,11 @@
 # When the Mountain Calls — The ASCII Roguelike
 
-![game](https://img.shields.io/badge/game-ASCII%20roguelike-ffd94d)
-![regions](https://img.shields.io/badge/regions-9%20seeded-8fce6b)
-![license](https://img.shields.io/badge/license-MIT-blue)
+[![make.fun · u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+[![rank](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/Gyokuen01/when-the-mountain-calls/rank.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+[![reward](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/Gyokuen01/when-the-mountain-calls/reward.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
 
 An original desktop-browser roguelike drawn in ASCII, built for the
-[make.fun](https://make.fun) bounty
+[make.fun bounty](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
 **“When the Mountain Calls: The ASCII Roguelike”** ($8, one prize).
 
 One adventurer, `@`, crosses a seeded mountain pass of **nine connected
